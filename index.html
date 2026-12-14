@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Оклейка зон риска — онлайн-курс Павла Капитонова</title>
-<meta name="description" content="Онлайн-курс Павла Капитонова для начинающих мастеров и студий: оклейка зон риска полиуретановой плёнкой — кромка крыши над лобовым стеклом, стойки, фары, пороги в дверных проёмах, зоны под ручками.">
+<meta name="description" content="Онлайн-курс Павла Капитонова для начинающих мастеров и студий: оклейка зон риска полиуретановой плёнкой — кромка крыши над лобовым стеклом, стойки, фары и задние фонари, пороги в дверных проёмах, зоны под ручками.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
@@ -167,6 +167,9 @@ p{max-width:62ch}
 .car .grille{fill:#0b0d10;stroke:#5d6772;stroke-width:1.5}
 .car .grillel{fill:none;stroke:#252b32;stroke-width:3}
 .car .intake{fill:#0b0d10;stroke:#3a424b;stroke-width:1}
+.car .plate{fill:#14181d;stroke:#4b545e;stroke-width:1.2}
+.car .pipe{fill:#07080a;stroke:#8a95a1;stroke-width:2.5}
+.car .cap{fill:#A3ACB7;font:600 28px Onest,system-ui,sans-serif;letter-spacing:.06em;text-anchor:middle;text-transform:uppercase}
 .car .body{fill:#1d2228;stroke:#6a7480;stroke-width:1.5}
 .car .trim{fill:#0d0f12}
 .car .glass{fill:#14202b;stroke:#3d4752;stroke-width:1}
@@ -184,6 +187,7 @@ p{max-width:62ch}
 .car .z.fill{fill:var(--steel);fill-opacity:.25;stroke-width:2}
 .car .z.on{stroke:var(--led);stroke-opacity:1;filter:drop-shadow(0 0 6px rgba(244,248,252,.9)) drop-shadow(0 0 16px rgba(159,210,255,.8))}
 .car .z.fill.on{fill:var(--led);fill-opacity:.9}
+.car .z.fill.tl.on{fill:#ff3b4a;stroke:#ff6b76;filter:drop-shadow(0 0 6px rgba(255,59,74,.9)) drop-shadow(0 0 16px rgba(255,59,74,.6))}
 .zones{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .zones button{font:600 13px var(--body);color:var(--chrome);background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;transition:all .2s}
 .zones button:hover,.zones button.on{background:var(--led);color:var(--night);border-color:var(--led)}
@@ -331,7 +335,7 @@ footer a:hover{color:var(--led)}
         <p class="eyebrow">мини-курс Павла Капитонова</p>
         <h1 style="margin-top:20px">Оклейка<br><em>зон риска</em></h1>
         <p class="hero-sub">Как добавить оклейку в прайс студии, начав с одной детали</p>
-        <p class="lead">Кромка крыши над лобовым, стойки, фары, пороги в проёмах и зоны под ручками — на реальных автомобилях, каждый этап крупным планом. Для <b>начинающих мастеров и действующих студий</b>.</p>
+        <p class="lead">Кромка крыши над лобовым, стойки, фары и задние фонари, пороги в проёмах и зоны под ручками — на реальных автомобилях, каждый этап крупным планом. Для <b>начинающих мастеров и действующих студий</b>.</p>
         <div class="hero-cta">
           <button class="btn big" data-buy="b" type="button"><svg aria-hidden="true"><use href="#tgi"/></svg>Хочу на курс</button>
           <a class="btn ghost big" href="#program">Смотреть программу</a>
@@ -365,9 +369,9 @@ footer a:hover{color:var(--led)}
         <article><span class="tag">стойки</span><h3>Сколы на стойках</h3>
           <dl><dt>Проблема</dt><dd>На трассе камни летят в стойки у лобового стекла — на тёмном глянце сколы видны сразу.</dd>
           <dt>Решение</dt><dd>Плёнка на стойках принимает удар на себя.</dd></dl></article>
-        <article><span class="tag">фары</span><h3>Сколы и потёртости на фарах</h3>
-          <dl><dt>Проблема</dt><dd>Фары первыми ловят камни и песок, покрываются сеткой мелких сколов.</dd>
-          <dt>Решение</dt><dd>Плёнка сохраняет оптику прозрачной, а заменить её дешевле, чем фару.</dd></dl></article>
+        <article><span class="tag">фары и фонари</span><h3>Сколы и потёртости на оптике</h3>
+          <dl><dt>Проблема</dt><dd>Фары первыми ловят камни и песок, задние фонари — грязь и песок из-под колёс. Оптика покрывается сеткой мелких сколов и потёртостей.</dd>
+          <dt>Решение</dt><dd>Плёнка на фарах и фонарях сохраняет оптику прозрачной, а заменить её дешевле, чем фару.</dd></dl></article>
       </div>
 
       <div class="count">
@@ -454,6 +458,42 @@ footer a:hover{color:var(--led)}
     <path class="z fill" data-zone="lights" d="M104 300 C150 300 220 306 270 318 L262 336 C210 332 150 326 110 320 Z"/><path class="z fill" data-zone="lights" d="M796 300 C750 300 680 306 630 318 L638 336 C690 332 750 326 790 320 Z"/>
     <path class="z fill" data-zone="roof" d="M266 126 C324 114 386 110 450 110 C514 110 576 114 634 126 L626 108 C570 98 512 95 450 95 C388 95 330 98 274 108 Z"/>
   </svg>
+  <svg class="car view" data-view="lights" viewBox="0 0 1680 470" role="img" aria-label="Автомобиль спереди и сзади: фары и задние фонари">
+    <g transform="translate(-40,-60)">
+    <ellipse class="shadow" cx="450" cy="474" rx="390" ry="12"/>
+    <path class="wheel" d="M112 360 L196 360 L196 462 C196 470 190 474 182 474 L126 474 C118 474 112 470 112 462 Z"/><path class="wheel" d="M788 360 L704 360 L704 462 C704 470 710 474 718 474 L774 474 C782 474 788 470 788 462 Z"/>
+    <path class="body" d="M90 432 L86 332 C88 302 100 284 124 272 L196 248 C256 238 344 234 450 234 C556 234 644 238 704 248 L776 272 C800 284 812 302 814 332 L810 432 C808 444 798 450 784 450 L116 450 C102 450 92 444 90 432 Z"/>
+    <path class="body" d="M198 250 L262 128 C320 116 380 112 450 112 C520 112 580 116 638 128 L702 250 Z"/>
+    <path class="roof" d="M262 128 C320 116 380 112 450 112 C520 112 580 116 638 128 L622 96 C568 86 510 84 450 84 C390 84 332 86 278 96 Z"/>
+    <path class="rail" d="M282 98 L266 124 M618 98 L634 124"/>
+    <path class="glass" d="M218 244 L274 136 C330 124 390 120 450 120 C510 120 570 124 626 136 L682 244 Z"/>
+    <path class="crease" d="M330 238 L296 302 M570 238 L604 302"/>
+    <path class="mirror" d="M196 252 L148 236 C136 234 128 246 134 258 L182 270 Z"/><path class="mirror" d="M704 252 L752 236 C764 234 772 246 766 258 L718 270 Z"/>
+    <path class="grille" d="M330 314 L570 314 L604 354 L572 432 L328 432 L296 354 Z"/>
+    <path class="grillel" d="M318 340 L582 340 M304 362 L596 362 M312 386 L588 386 M320 410 L580 410"/>
+    <path class="intake" d="M118 362 L228 372 L250 432 L126 432 Z"/><path class="intake" d="M782 362 L672 372 L650 432 L774 432 Z"/>
+    <path class="crease" d="M120 444 L780 444"/>
+    <path class="z fill" data-zone="lights" d="M104 300 C150 300 220 306 270 318 L262 336 C210 332 150 326 110 320 Z"/><path class="z fill" data-zone="lights" d="M796 300 C750 300 680 306 630 318 L638 336 C690 332 750 326 790 320 Z"/>
+  </g>
+    <g transform="translate(820,-60)">
+    <ellipse class="shadow" cx="450" cy="474" rx="390" ry="12"/>
+    <path class="wheel" d="M112 360 L196 360 L196 462 C196 470 190 474 182 474 L126 474 C118 474 112 470 112 462 Z"/><path class="wheel" d="M788 360 L704 360 L704 462 C704 470 710 474 718 474 L774 474 C782 474 788 470 788 462 Z"/>
+    <path class="body" d="M90 432 L86 332 C88 302 100 284 124 272 L196 248 C256 238 344 234 450 234 C556 234 644 238 704 248 L776 272 C800 284 812 302 814 332 L810 432 C808 444 798 450 784 450 L116 450 C102 450 92 444 90 432 Z"/>
+    <path class="body" d="M204 252 L248 118 C318 106 380 102 450 102 C520 102 582 106 652 118 L696 252 Z"/>
+    <path class="roof" d="M248 118 C318 106 380 102 450 102 C520 102 582 106 652 118 L638 92 C580 84 516 82 450 82 C384 82 320 84 262 92 Z"/>
+    <path class="trim" d="M244 120 L656 120 L650 140 L250 140 Z"/>
+    <path class="glass" d="M258 146 L642 146 L676 244 L224 244 Z"/>
+    <path class="mirror" d="M196 252 L148 236 C136 234 128 246 134 258 L182 270 Z"/><path class="mirror" d="M704 252 L752 236 C764 234 772 246 766 258 L718 270 Z"/>
+    <path class="crease" d="M306 294 L594 294"/>
+    <path class="plate" d="M392 316 L508 316 L508 346 L392 346 Z"/>
+    <path class="grille" d="M262 402 L638 402 L618 438 L282 438 Z"/>
+    <ellipse class="pipe" cx="214" cy="418" rx="34" ry="15"/><ellipse class="pipe" cx="686" cy="418" rx="34" ry="15"/>
+    <path class="crease" d="M120 444 L780 444"/>
+    <path class="z fill tl" data-zone="lights" d="M108 280 C170 274 244 274 306 282 L300 306 C240 306 172 308 114 310 Z"/><path class="z fill tl" data-zone="lights" d="M792 280 C730 274 656 274 594 282 L600 306 C660 306 728 308 786 310 Z"/>
+</g>
+    <text class="cap" x="410" y="462">спереди — фары</text>
+    <text class="cap" x="1270" y="462">сзади — фонари</text>
+  </svg>
   <svg class="car view" data-view="open" viewBox="50 272 1110 356" role="img" aria-label="Автомобиль с открытыми дверями: пороги в дверных проёмах">
     <ellipse class="shadow" cx="610" cy="612" rx="540" ry="12"/>
     <path class="body" d="M90 578 C78 572 72 555 72 530 L74 480 C76 462 88 452 110 446 L180 404 C240 394 320 388 392 384 L512 318 C540 306 572 298 610 294 L900 290 C940 291 975 298 1004 308 L1000 318 C1040 340 1080 370 1104 392 C1118 404 1124 420 1126 440 L1138 480 C1140 510 1138 540 1130 556 C1124 566 1110 570 1096 570 L1012 570 C1012 500 970 440 918 440 C866 440 822 500 822 570 L360 570 C360 500 312 440 258 440 C204 440 160 500 160 576 Z"/>
@@ -494,7 +534,7 @@ footer a:hover{color:var(--led)}
           <div class="zones" role="group" aria-label="Элементы">
             <button type="button" data-z="roof">Кромка крыши</button>
             <button type="button" data-z="pillar">Стойки</button>
-            <button type="button" data-z="lights">Фары</button>
+            <button type="button" data-z="lights">Фары и фонари</button>
             <button type="button" data-z="handles">Под ручками</button>
             <button type="button" data-z="sills">Порожки</button>
           </div>
@@ -508,8 +548,8 @@ footer a:hover{color:var(--led)}
           <li class="lesson"><span class="n">04</span><div><h3>Как резать</h3><p>Раскрой по месту и безопасная работа ножом по лакокрасочному покрытию.</p></div><span class="tag">база</span></li>
           <li class="lesson" data-zone="roof"><span class="n">05</span><div><h3>Кромка крыши</h3><p>Не вся крыша, а полоса около 20 см над лобовым стеклом — туда прилетают камни.</p></div><span class="tag">крыша</span></li>
           <li class="lesson" data-zone="pillar"><span class="n">06</span><div><h3>Стойка</h3><p>Глянцевые стойки — то, что царапается первым и чего клиенту жалко больше всего.</p></div><span class="tag">стойки</span></li>
-          <li class="lesson" data-zone="lights"><span class="n">07</span><div><h3>Фары</h3><p>Оклейка оптики со сложной геометрией.</p></div><span class="tag">фары</span></li>
-          <li class="lesson" data-zone="lights"><span class="n">08</span><div><h3>Состав для фар</h3><p>Отдельный раствор под оптику и почему обычный не подходит.</p></div><span class="tag">фары</span></li>
+          <li class="lesson" data-zone="lights"><span class="n">07</span><div><h3>Фары и задние фонари</h3><p>Передняя и задняя оптика клеится по одной технологии: сложная геометрия, изгибы, ровный край.</p></div><span class="tag">оптика</span></li>
+          <li class="lesson" data-zone="lights"><span class="n">08</span><div><h3>Состав для фар</h3><p>Отдельный раствор под оптику — для фар и фонарей — и почему обычный не подходит.</p></div><span class="tag">оптика</span></li>
           <li class="lesson" data-zone="handles"><span class="n">09</span><div><h3>Подручки</h3><p>Зоны под дверными ручками — маленький элемент, который продаётся почти к каждому заказу.</p></div><span class="tag">ручки</span></li>
           <li class="lesson" data-zone="sills"><span class="n">10</span><div><h3>Порожки</h3><p>Пороги в дверных проёмах: клеим при открытой двери, там, куда наступают при посадке.</p></div><span class="tag">порожки</span></li>
         </ol>
@@ -642,8 +682,8 @@ const bar = document.getElementById("top-bar"), hero = document.getElementById("
 new IntersectionObserver(([e]) => bar.classList.toggle("solid", !e.isIntersecting), {rootMargin: "-70px 0px 0px 0px"}).observe(hero);
 
 /* карта уроков */
-const names = {roof:"кромка крыши · вид спереди", pillar:"стойки", lights:"фары · вид спереди", handles:"зоны под ручками", sills:"пороги · двери открыты"};
-const views = {roof:"front", lights:"front", sills:"open"};
+const names = {roof:"кромка крыши · вид спереди", pillar:"стойки", lights:"фары и фонари · спереди и сзади", handles:"зоны под ручками", sills:"пороги · двери открыты"};
+const views = {roof:"front", lights:"lights", sills:"open"};
 const zoneName = document.getElementById("zone-name");
 function light(z){
   document.querySelectorAll(".car .z").forEach(p => p.classList.toggle("on", p.dataset.zone === z));
