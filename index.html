@@ -154,6 +154,7 @@ p{max-width:62ch}
 .car .body{fill:#1d2228;stroke:#6a7480;stroke-width:1.5}
 .car .trim{fill:#0d0f12}
 .car .glass{fill:#14202b;stroke:#3d4752;stroke-width:1}
+.car .rail{fill:none;stroke:#7d8792;stroke-width:4;stroke-linecap:round}
 .car .crease{fill:none;stroke:rgba(244,248,252,.16);stroke-width:1.2}
 .car .seam{fill:none;stroke:rgba(0,0,0,.55);stroke-width:1.4}
 .car .mirror{fill:#1d2228;stroke:#6a7480;stroke-width:1.2}
@@ -163,7 +164,7 @@ p{max-width:62ch}
 .car .rimc{fill:#151a20;stroke:#7d8792;stroke-width:2}
 .car .spoke{fill:none;stroke:#8a95a1;stroke-width:3;stroke-linecap:round}
 .car .hub{fill:#2a3038;stroke:#8a95a1;stroke-width:1.5}
-.car .z{fill:none;stroke:var(--steel);stroke-opacity:.35;stroke-width:9;stroke-linecap:round;transition:stroke .3s, stroke-opacity .3s, filter .3s}
+.car .z{fill:none;stroke:var(--steel);stroke-opacity:.35;stroke-width:13;stroke-linecap:round;transition:stroke .3s, stroke-opacity .3s, filter .3s}
 .car .z.fill{fill:var(--steel);fill-opacity:.25;stroke-width:2}
 .car .z.on{stroke:var(--led);stroke-opacity:1;filter:drop-shadow(0 0 6px rgba(244,248,252,.9)) drop-shadow(0 0 16px rgba(159,210,255,.8))}
 .car .z.fill.on{fill:var(--led);fill-opacity:.9}
@@ -391,33 +392,34 @@ footer a:hover{color:var(--led)}
       </div>
       <div class="prog-grid">
         <div class="car-box">
-          <p class="eyebrow"><span>на примере Audi A4</span><b id="zone-name">наведи на урок</b></p>
-          <svg class="car" viewBox="0 0 900 276" role="img" aria-label="Audi A4 сбоку: элементы, которые разбираются в курсе">
-            <ellipse class="shadow" cx="452" cy="262" rx="420" ry="9"/>
-            <path class="body" d="M64 214 C50 212 42 204 40 190 L38 140 C38 116 44 100 60 92 L150 82 C190 56 240 34 290 26 C340 16 380 13 420 13 C460 13 486 18 506 28 L604 86 C690 96 770 106 828 118 C850 124 860 136 862 150 L864 196 C864 210 858 220 846 222 L776 222 C776 172 744 134 705 134 C666 134 634 172 634 222 L286 222 C286 172 255 134 216 134 C177 134 146 172 146 212 Z"/>
-            <path class="trim" d="M596 96 L504 36 C484 27 456 22 420 22 C378 22 338 27 298 36 C264 48 236 70 208 96 Z"/>
-            <path class="glass" d="M582 94 L500 40 C484 33 468 29 452 29 L452 95 Z"/>
-            <path class="glass" d="M440 29 C400 28 362 31 328 38 L310 95 L440 95 Z"/>
-            <path class="glass" d="M318 42 C290 51 262 68 236 92 L300 94 Z"/>
-            <path class="crease" d="M840 124 C640 114 300 106 58 102"/>
-            <path class="crease" d="M770 198 C600 194 420 194 300 198"/>
-            <path class="seam" d="M622 98 C618 140 618 186 626 222 M447 96 L447 222 M300 96 C296 140 292 180 290 216"/>
-            <path class="mirror" d="M600 98 L588 82 C580 76 564 78 562 86 L568 100 Z"/>
-            <path class="tail" d="M42 100 C64 96 96 94 124 92 L120 104 C92 106 66 108 44 112 Z"/>
-            <path class="z" data-zone="pillar" d="M598 90 L506 32"/>
-            <path class="z fill" data-zone="pillar" d="M442 28 L452 28 L452 96 L442 96 Z"/>
-            <path class="z fill" data-zone="lights" d="M790 112 C816 114 842 120 856 128 L858 140 C832 136 808 130 794 124 Z"/>
-            <path class="z" data-zone="handles" d="M540 116 L572 116"/>
-            <path class="z" data-zone="handles" d="M380 114 L412 114"/>
-            <path class="z" data-zone="sills" d="M304 228 L616 228"/>
-            <circle class="wheel" cx="216" cy="203" r="58"/>
-            <circle class="rimc" cx="216" cy="203" r="41"/>
-            <path class="spoke" d="M214.9 194.1L208.4 164.7 M217.1 194.1L223.6 164.7 M224.2 199.2L250.0 184.0 M224.8 201.3L254.7 198.4 M222.1 209.6L244.6 229.5 M220.4 210.9L232.4 238.4 M211.6 210.9L199.6 238.4 M209.9 209.6L187.4 229.5 M207.2 201.3L177.3 198.4 M207.8 199.2L182.0 184.0"/>
-            <circle class="hub" cx="216" cy="203" r="8"/>
-            <circle class="wheel" cx="705" cy="203" r="58"/>
-            <circle class="rimc" cx="705" cy="203" r="41"/>
-            <path class="spoke" d="M703.9 194.1L697.4 164.7 M706.1 194.1L712.6 164.7 M713.2 199.2L739.0 184.0 M713.8 201.3L743.7 198.4 M711.1 209.6L733.6 229.5 M709.4 210.9L721.4 238.4 M700.6 210.9L688.6 238.4 M698.9 209.6L676.4 229.5 M696.2 201.3L666.3 198.4 M696.8 199.2L671.0 184.0"/>
-            <circle class="hub" cx="705" cy="203" r="8"/>
+          <p class="eyebrow"><span>карта уроков</span><b id="zone-name">наведи на урок</b></p>
+          <svg class="car" viewBox="50 272 1110 356" role="img" aria-label="Автомобиль сбоку: элементы, которые разбираются в курсе">
+            <ellipse class="shadow" cx="610" cy="612" rx="540" ry="12"/>
+            <path class="body" d="M90 578 C78 572 72 555 72 530 L74 480 C76 462 88 452 110 446 L180 404 C240 394 320 388 392 384 L512 318 C540 306 572 298 610 294 L900 290 C940 291 975 298 1004 308 L1000 318 C1040 340 1080 370 1104 392 C1118 404 1124 420 1126 440 L1138 480 C1140 510 1138 540 1130 556 C1124 566 1110 570 1096 570 L1012 570 C1012 500 970 440 918 440 C866 440 822 500 822 570 L360 570 C360 500 312 440 258 440 C204 440 160 500 160 576 Z"/>
+            <path class="trim" d="M398 396 L500 334 C540 316 590 310 650 308 L930 306 C968 307 990 318 1008 340 L1022 386 Z"/>
+            <path class="glass" d="M420 392 L504 338 C536 322 580 316 632 314 L630 388 Z"/>
+            <path class="glass" d="M660 314 L820 312 L842 386 L660 388 Z"/>
+            <path class="glass" d="M836 312 L928 311 C962 312 984 322 998 342 L1008 384 L856 386 Z"/>
+            <path class="rail" d="M600 299 L960 297"/>
+            <path class="crease" d="M180 442 C400 432 800 428 1060 452"/>
+            <path class="crease" d="M372 524 C500 518 700 518 820 524"/>
+            <path class="seam" d="M380 398 C376 450 372 520 376 566 M646 392 L644 566 M842 388 C850 450 840 520 822 566"/>
+            <path class="mirror" d="M482 380 L470 372 C452 368 438 376 436 388 C436 398 446 404 462 404 L484 400 Z"/>
+            <path class="tail" d="M1060 408 L1112 404 L1116 432 L1080 442 Z"/>
+            <path class="z" data-zone="pillar" d="M404 390 L504 330"/>
+            <path class="z fill" data-zone="pillar" d="M634 312 L656 312 L656 390 L634 390 Z"/>
+            <path class="z fill" data-zone="lights" d="M88 462 C110 452 140 447 174 449 L160 464 C130 470 106 472 90 474 Z"/>
+            <path class="z" data-zone="handles" d="M574 428 L626 428"/>
+            <path class="z" data-zone="handles" d="M798 422 L848 422"/>
+            <path class="z" data-zone="sills" d="M386 578 L810 578"/>
+            <circle class="wheel" cx="258" cy="532" r="80"/>
+            <circle class="rimc" cx="258" cy="532" r="60"/>
+            <path class="spoke" d="M255.3 519.3L249.7 475.6 M260.7 519.3L266.3 475.6 M269.3 525.5L309.1 506.7 M270.9 530.6L314.2 522.5 M267.7 540.7L297.9 572.7 M263.3 543.9L284.4 582.5 M252.7 543.9L231.6 582.5 M248.3 540.7L218.1 572.7 M245.1 530.6L201.8 522.5 M246.7 525.5L206.9 506.7"/>
+            <circle class="hub" cx="258" cy="532" r="12"/>
+            <circle class="wheel" cx="918" cy="532" r="80"/>
+            <circle class="rimc" cx="918" cy="532" r="60"/>
+            <path class="spoke" d="M915.3 519.3L909.7 475.6 M920.7 519.3L926.3 475.6 M929.3 525.5L969.1 506.7 M930.9 530.6L974.2 522.5 M927.7 540.7L957.9 572.7 M923.3 543.9L944.4 582.5 M912.7 543.9L891.6 582.5 M908.3 540.7L878.1 572.7 M905.1 530.6L861.8 522.5 M906.7 525.5L866.9 506.7"/>
+            <circle class="hub" cx="918" cy="532" r="12"/>
           </svg>
           <div class="zones" role="group" aria-label="Элементы">
             <button type="button" data-z="pillar">Стойки</button>
