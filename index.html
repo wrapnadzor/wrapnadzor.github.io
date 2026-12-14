@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Оклейка зон риска — онлайн-курс Павла Капитонова</title>
-<meta name="description" content="Онлайн-курс Павла Капитонова для начинающих мастеров и студий: оклейка зон риска полиуретановой плёнкой — стойки, фары, порожки, зоны под ручками.">
+<meta name="description" content="Онлайн-курс Павла Капитонова для начинающих мастеров и студий: оклейка зон риска полиуретановой плёнкой — кромка крыши над лобовым стеклом, стойки, фары, пороги в дверных проёмах, зоны под ручками.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
@@ -150,7 +150,23 @@ p{max-width:62ch}
 .car-box{position:sticky;top:90px;border-radius:22px;border:1px solid var(--line);background:radial-gradient(90% 70% at 50% 30%,#1e242c,#0c0e11);padding:28px 22px 24px}
 .car-box .eyebrow{display:flex;justify-content:space-between;gap:10px}
 .car-box .eyebrow b{color:var(--led);font-weight:600}
-.car{width:100%;height:auto;margin:22px 0 10px}
+.stage{display:grid;align-items:center;margin:18px 0 10px;min-height:0}
+.stage .view{grid-area:1/1;width:100%;height:auto;opacity:0;transition:opacity .45s;pointer-events:none}
+.stage .view.on{opacity:1}
+.stage .view[data-view="front"]{width:72%;justify-self:center}
+.car .roof{fill:#2a3038;stroke:#6a7480;stroke-width:1.2}
+.car .cabin{fill:#07080a;stroke:#3a424b;stroke-width:1}
+.car .seat{fill:#1a1e23;stroke:#2c333b;stroke-width:1}
+.car .pillarb{fill:#1d2228}
+.car .sill{fill:#262c33;stroke:#4b545e;stroke-width:1}
+.car .door{fill:#242a31;stroke:#6a7480;stroke-width:1.4}
+.car .doorframe{fill:#0d0f12;stroke:#6a7480;stroke-width:1.2}
+.car .doorglass{fill:#14202b}
+.car .dooredge{fill:#14181d;stroke:#3a424b;stroke-width:1}
+.car .hl{fill:#2a3038;stroke:#6a7480;stroke-width:1}
+.car .grille{fill:#0b0d10;stroke:#5d6772;stroke-width:1.5}
+.car .grillel{fill:none;stroke:#252b32;stroke-width:3}
+.car .intake{fill:#0b0d10;stroke:#3a424b;stroke-width:1}
 .car .body{fill:#1d2228;stroke:#6a7480;stroke-width:1.5}
 .car .trim{fill:#0d0f12}
 .car .glass{fill:#14202b;stroke:#3d4752;stroke-width:1}
@@ -315,13 +331,13 @@ footer a:hover{color:var(--led)}
         <p class="eyebrow">мини-курс Павла Капитонова</p>
         <h1 style="margin-top:20px">Оклейка<br><em>зон риска</em></h1>
         <p class="hero-sub">Как добавить оклейку в прайс студии, начав с одной детали</p>
-        <p class="lead">Стойки, фары, порожки и зоны под ручками — на реальных автомобилях, каждый этап крупным планом. Для <b>начинающих мастеров и действующих студий</b>.</p>
+        <p class="lead">Кромка крыши над лобовым, стойки, фары, пороги в проёмах и зоны под ручками — на реальных автомобилях, каждый этап крупным планом. Для <b>начинающих мастеров и действующих студий</b>.</p>
         <div class="hero-cta">
           <button class="btn big" data-buy="b" type="button"><svg aria-hidden="true"><use href="#tgi"/></svg>Хочу на курс</button>
           <a class="btn ghost big" href="#program">Смотреть программу</a>
         </div>
         <div class="hero-facts">
-          <div><b>10</b>видеоуроков</div>
+          <div><b>11</b>видеоуроков</div>
           <div><b>3 мес.</b>доступ ко всем урокам</div>
           <div><b>от 25 000 ₽</b>два тарифа</div>
         </div>
@@ -345,7 +361,7 @@ footer a:hover{color:var(--led)}
           <dt>Решение</dt><dd>Закрываем выемку прозрачной плёнкой. Царапины остаются на плёнке, лак под ней целый.</dd></dl></article>
         <article><span class="tag">порожки</span><h3>Стёртая краска на порогах</h3>
           <dl><dt>Проблема</dt><dd>Пассажиры и дети задевают пороги обувью, когда садятся в машину. Песок с подошвы стирает краску.</dd>
-          <dt>Решение</dt><dd>Плёнка на окрашенной части порога. Садятся как обычно — трётся уже защита.</dd></dl></article>
+          <dt>Решение</dt><dd>Плёнка на пороге в дверном проёме. Садятся как обычно — трётся уже защита.</dd></dl></article>
         <article><span class="tag">стойки</span><h3>Сколы на стойках</h3>
           <dl><dt>Проблема</dt><dd>На трассе камни летят в стойки у лобового стекла — на тёмном глянце сколы видны сразу.</dd>
           <dt>Решение</dt><dd>Плёнка на стойках принимает удар на себя.</dd></dl></article>
@@ -393,35 +409,90 @@ footer a:hover{color:var(--led)}
       <div class="prog-grid">
         <div class="car-box">
           <p class="eyebrow"><span>карта уроков</span><b id="zone-name">наведи на урок</b></p>
-          <svg class="car" viewBox="50 272 1110 356" role="img" aria-label="Автомобиль сбоку: элементы, которые разбираются в курсе">
-            <ellipse class="shadow" cx="610" cy="612" rx="540" ry="12"/>
-            <path class="body" d="M90 578 C78 572 72 555 72 530 L74 480 C76 462 88 452 110 446 L180 404 C240 394 320 388 392 384 L512 318 C540 306 572 298 610 294 L900 290 C940 291 975 298 1004 308 L1000 318 C1040 340 1080 370 1104 392 C1118 404 1124 420 1126 440 L1138 480 C1140 510 1138 540 1130 556 C1124 566 1110 570 1096 570 L1012 570 C1012 500 970 440 918 440 C866 440 822 500 822 570 L360 570 C360 500 312 440 258 440 C204 440 160 500 160 576 Z"/>
-            <path class="trim" d="M398 396 L500 334 C540 316 590 310 650 308 L930 306 C968 307 990 318 1008 340 L1022 386 Z"/>
-            <path class="glass" d="M420 392 L504 338 C536 322 580 316 632 314 L630 388 Z"/>
-            <path class="glass" d="M660 314 L820 312 L842 386 L660 388 Z"/>
-            <path class="glass" d="M836 312 L928 311 C962 312 984 322 998 342 L1008 384 L856 386 Z"/>
-            <path class="rail" d="M600 299 L960 297"/>
-            <path class="crease" d="M180 442 C400 432 800 428 1060 452"/>
-            <path class="crease" d="M372 524 C500 518 700 518 820 524"/>
-            <path class="seam" d="M380 398 C376 450 372 520 376 566 M646 392 L644 566 M842 388 C850 450 840 520 822 566"/>
-            <path class="mirror" d="M482 380 L470 372 C452 368 438 376 436 388 C436 398 446 404 462 404 L484 400 Z"/>
-            <path class="tail" d="M1060 408 L1112 404 L1116 432 L1080 442 Z"/>
-            <path class="z" data-zone="pillar" d="M404 390 L504 330"/>
-            <path class="z fill" data-zone="pillar" d="M634 312 L656 312 L656 390 L634 390 Z"/>
-            <path class="z fill" data-zone="lights" d="M88 462 C110 452 140 447 174 449 L160 464 C130 470 106 472 90 474 Z"/>
-            <path class="z" data-zone="handles" d="M574 428 L626 428"/>
-            <path class="z" data-zone="handles" d="M798 422 L848 422"/>
-            <path class="z" data-zone="sills" d="M386 578 L810 578"/>
-            <circle class="wheel" cx="258" cy="532" r="80"/>
-            <circle class="rimc" cx="258" cy="532" r="60"/>
-            <path class="spoke" d="M255.3 519.3L249.7 475.6 M260.7 519.3L266.3 475.6 M269.3 525.5L309.1 506.7 M270.9 530.6L314.2 522.5 M267.7 540.7L297.9 572.7 M263.3 543.9L284.4 582.5 M252.7 543.9L231.6 582.5 M248.3 540.7L218.1 572.7 M245.1 530.6L201.8 522.5 M246.7 525.5L206.9 506.7"/>
-            <circle class="hub" cx="258" cy="532" r="12"/>
-            <circle class="wheel" cx="918" cy="532" r="80"/>
-            <circle class="rimc" cx="918" cy="532" r="60"/>
-            <path class="spoke" d="M915.3 519.3L909.7 475.6 M920.7 519.3L926.3 475.6 M929.3 525.5L969.1 506.7 M930.9 530.6L974.2 522.5 M927.7 540.7L957.9 572.7 M923.3 543.9L944.4 582.5 M912.7 543.9L891.6 582.5 M908.3 540.7L878.1 572.7 M905.1 530.6L861.8 522.5 M906.7 525.5L866.9 506.7"/>
-            <circle class="hub" cx="918" cy="532" r="12"/>
-          </svg>
+          <div class="stage">
+  <svg class="car view on" data-view="side" viewBox="50 272 1110 356" role="img" aria-label="Автомобиль сбоку: стойки и зоны под ручками">
+    <ellipse class="shadow" cx="610" cy="612" rx="540" ry="12"/>
+    <path class="body" d="M90 578 C78 572 72 555 72 530 L74 480 C76 462 88 452 110 446 L180 404 C240 394 320 388 392 384 L512 318 C540 306 572 298 610 294 L900 290 C940 291 975 298 1004 308 L1000 318 C1040 340 1080 370 1104 392 C1118 404 1124 420 1126 440 L1138 480 C1140 510 1138 540 1130 556 C1124 566 1110 570 1096 570 L1012 570 C1012 500 970 440 918 440 C866 440 822 500 822 570 L360 570 C360 500 312 440 258 440 C204 440 160 500 160 576 Z"/>
+    <path class="trim" d="M398 396 L500 334 C540 316 590 310 650 308 L930 306 C968 307 990 318 1008 340 L1022 386 Z"/>
+    <path class="glass" d="M420 392 L504 338 C536 322 580 316 632 314 L630 388 Z"/>
+    <path class="glass" d="M660 314 L820 312 L842 386 L660 388 Z"/>
+    <path class="glass" d="M836 312 L928 311 C962 312 984 322 998 342 L1008 384 L856 386 Z"/>
+    <path class="rail" d="M600 299 L960 297"/>
+    <path class="crease" d="M180 442 C400 432 800 428 1060 452"/>
+    <path class="tail" d="M1060 408 L1112 404 L1116 432 L1080 442 Z"/>
+    <path class="hl" d="M88 462 C110 452 140 447 174 449 L160 464 C130 470 106 472 90 474 Z"/>
+    <path class="crease" d="M372 524 C500 518 700 518 820 524"/>
+    <path class="seam" d="M380 398 C376 450 372 520 376 566 M646 392 L644 566 M842 388 C850 450 840 520 822 566"/>
+    <path class="mirror" d="M482 380 L470 372 C452 368 438 376 436 388 C436 398 446 404 462 404 L484 400 Z"/>
+    <path class="z" data-zone="pillar" d="M404 390 L504 330"/>
+    <path class="z fill" data-zone="pillar" d="M634 312 L656 312 L656 390 L634 390 Z"/>
+    <path class="z" data-zone="handles" d="M574 428 L626 428"/>
+    <path class="z" data-zone="handles" d="M798 422 L848 422"/>
+    <circle class="wheel" cx="258" cy="532" r="80"/>
+    <circle class="rimc" cx="258" cy="532" r="60"/>
+    <path class="spoke" d="M255.3 519.5L249.7 475.8 M260.7 519.5L266.3 475.8 M269.1 525.6L308.9 506.7 M270.7 530.7L314.0 522.5 M267.5 540.6L297.7 572.6 M263.2 543.7L284.3 582.3 M252.8 543.7L231.7 582.3 M248.5 540.6L218.3 572.6 M245.3 530.7L202.0 522.5 M246.9 525.6L207.1 506.7"/>
+    <circle class="hub" cx="258" cy="532" r="12"/>
+    <circle class="wheel" cx="918" cy="532" r="80"/>
+    <circle class="rimc" cx="918" cy="532" r="60"/>
+    <path class="spoke" d="M915.3 519.5L909.7 475.8 M920.7 519.5L926.3 475.8 M929.1 525.6L968.9 506.7 M930.7 530.7L974.0 522.5 M927.5 540.6L957.7 572.6 M923.2 543.7L944.3 582.3 M912.8 543.7L891.7 582.3 M908.5 540.6L878.3 572.6 M905.3 530.7L862.0 522.5 M906.9 525.6L867.1 506.7"/>
+    <circle class="hub" cx="918" cy="532" r="12"/>
+  </svg>
+  <svg class="car view" data-view="front" viewBox="40 60 820 430" role="img" aria-label="Автомобиль спереди: фары и кромка крыши над лобовым стеклом">
+    <ellipse class="shadow" cx="450" cy="474" rx="390" ry="12"/>
+    <path class="wheel" d="M112 360 L196 360 L196 462 C196 470 190 474 182 474 L126 474 C118 474 112 470 112 462 Z"/><path class="wheel" d="M788 360 L704 360 L704 462 C704 470 710 474 718 474 L774 474 C782 474 788 470 788 462 Z"/>
+    <path class="body" d="M90 432 L86 332 C88 302 100 284 124 272 L196 248 C256 238 344 234 450 234 C556 234 644 238 704 248 L776 272 C800 284 812 302 814 332 L810 432 C808 444 798 450 784 450 L116 450 C102 450 92 444 90 432 Z"/>
+    <path class="body" d="M198 250 L262 128 C320 116 380 112 450 112 C520 112 580 116 638 128 L702 250 Z"/>
+    <path class="roof" d="M262 128 C320 116 380 112 450 112 C520 112 580 116 638 128 L622 96 C568 86 510 84 450 84 C390 84 332 86 278 96 Z"/>
+    <path class="rail" d="M282 98 L266 124 M618 98 L634 124"/>
+    <path class="glass" d="M218 244 L274 136 C330 124 390 120 450 120 C510 120 570 124 626 136 L682 244 Z"/>
+    <path class="crease" d="M330 238 L296 302 M570 238 L604 302"/>
+    <path class="mirror" d="M196 252 L148 236 C136 234 128 246 134 258 L182 270 Z"/><path class="mirror" d="M704 252 L752 236 C764 234 772 246 766 258 L718 270 Z"/>
+    <path class="grille" d="M330 314 L570 314 L604 354 L572 432 L328 432 L296 354 Z"/>
+    <path class="grillel" d="M318 340 L582 340 M304 362 L596 362 M312 386 L588 386 M320 410 L580 410"/>
+    <path class="intake" d="M118 362 L228 372 L250 432 L126 432 Z"/><path class="intake" d="M782 362 L672 372 L650 432 L774 432 Z"/>
+    <path class="crease" d="M120 444 L780 444"/>
+    <path class="z fill" data-zone="lights" d="M104 300 C150 300 220 306 270 318 L262 336 C210 332 150 326 110 320 Z"/><path class="z fill" data-zone="lights" d="M796 300 C750 300 680 306 630 318 L638 336 C690 332 750 326 790 320 Z"/>
+    <path class="z fill" data-zone="roof" d="M266 126 C324 114 386 110 450 110 C514 110 576 114 634 126 L626 108 C570 98 512 95 450 95 C388 95 330 98 274 108 Z"/>
+  </svg>
+  <svg class="car view" data-view="open" viewBox="50 272 1110 356" role="img" aria-label="Автомобиль с открытыми дверями: пороги в дверных проёмах">
+    <ellipse class="shadow" cx="610" cy="612" rx="540" ry="12"/>
+    <path class="body" d="M90 578 C78 572 72 555 72 530 L74 480 C76 462 88 452 110 446 L180 404 C240 394 320 388 392 384 L512 318 C540 306 572 298 610 294 L900 290 C940 291 975 298 1004 308 L1000 318 C1040 340 1080 370 1104 392 C1118 404 1124 420 1126 440 L1138 480 C1140 510 1138 540 1130 556 C1124 566 1110 570 1096 570 L1012 570 C1012 500 970 440 918 440 C866 440 822 500 822 570 L360 570 C360 500 312 440 258 440 C204 440 160 500 160 576 Z"/>
+    <path class="trim" d="M1008 340 C990 318 968 307 930 306 L840 308 L856 386 L1022 386 Z"/>
+    <path class="glass" d="M836 312 L928 311 C962 312 984 322 998 342 L1008 384 L856 386 Z"/>
+    <path class="cabin" d="M398 396 L500 334 C536 318 590 311 640 310 L640 566 L380 566 C374 520 378 440 398 396 Z"/>
+    <path class="cabin" d="M656 310 L826 309 L842 388 C850 450 842 520 824 566 L656 566 Z"/>
+    <path class="seat" d="M560 400 C556 372 566 352 586 350 C604 350 612 366 610 392 L604 500 L560 504 Z M520 500 L610 494 L612 520 L520 528 Z"/>
+    <path class="seat" d="M760 396 C758 372 768 356 786 356 C804 358 812 374 810 398 L806 498 L762 500 Z M712 500 L812 494 L814 520 L712 528 Z"/>
+    <path class="pillarb" d="M640 308 L656 308 L656 566 L640 566 Z"/>
+    <path class="sill" d="M376 540 L640 538 L640 572 L370 572 Z"/>
+    <path class="sill" d="M656 538 L828 538 L822 572 L656 572 Z"/>
+    <path class="z fill" data-zone="sills" d="M378 540 L640 538 L640 552 L376 554 Z"/>
+    <path class="z fill" data-zone="sills" d="M656 538 L828 538 L826 552 L656 552 Z"/>
+    <path class="rail" d="M600 299 L960 297"/>
+    <path class="crease" d="M180 442 C400 432 800 428 1060 452"/>
+    <path class="tail" d="M1060 408 L1112 404 L1116 432 L1080 442 Z"/>
+    <path class="hl" d="M88 462 C110 452 140 447 174 449 L160 464 C130 470 106 472 90 474 Z"/>
+    <path class="door" d="M384 396 L384 566 L486 600 L492 372 Z"/>
+    <path class="doorframe" d="M396 394 L410 334 L494 292 L492 372 Z"/>
+    <path class="doorglass" d="M404 386 L414 340 L484 304 L483 370 Z"/>
+    <path class="dooredge" d="M486 600 L492 372 L500 370 L496 598 Z"/>
+    <path class="door" d="M652 392 L652 566 L734 598 L740 366 Z"/>
+    <path class="doorframe" d="M652 392 L652 312 L742 288 L740 366 Z"/>
+    <path class="doorglass" d="M660 384 L660 320 L732 300 L731 364 Z"/>
+    <path class="dooredge" d="M734 598 L740 366 L748 364 L744 596 Z"/>
+    <path class="mirror" d="M482 380 L470 372 C452 368 438 376 436 388 C436 398 446 404 462 404 L484 400 Z"/>
+    <circle class="wheel" cx="258" cy="532" r="80"/>
+    <circle class="rimc" cx="258" cy="532" r="60"/>
+    <path class="spoke" d="M255.3 519.5L249.7 475.8 M260.7 519.5L266.3 475.8 M269.1 525.6L308.9 506.7 M270.7 530.7L314.0 522.5 M267.5 540.6L297.7 572.6 M263.2 543.7L284.3 582.3 M252.8 543.7L231.7 582.3 M248.5 540.6L218.3 572.6 M245.3 530.7L202.0 522.5 M246.9 525.6L207.1 506.7"/>
+    <circle class="hub" cx="258" cy="532" r="12"/>
+    <circle class="wheel" cx="918" cy="532" r="80"/>
+    <circle class="rimc" cx="918" cy="532" r="60"/>
+    <path class="spoke" d="M915.3 519.5L909.7 475.8 M920.7 519.5L926.3 475.8 M929.1 525.6L968.9 506.7 M930.7 530.7L974.0 522.5 M927.5 540.6L957.7 572.6 M923.2 543.7L944.3 582.3 M912.8 543.7L891.7 582.3 M908.5 540.6L878.3 572.6 M905.3 530.7L862.0 522.5 M906.9 525.6L867.1 506.7"/>
+    <circle class="hub" cx="918" cy="532" r="12"/>
+  </svg>
+          </div>
           <div class="zones" role="group" aria-label="Элементы">
+            <button type="button" data-z="roof">Кромка крыши</button>
             <button type="button" data-z="pillar">Стойки</button>
             <button type="button" data-z="lights">Фары</button>
             <button type="button" data-z="handles">Под ручками</button>
@@ -435,11 +506,12 @@ footer a:hover{color:var(--led)}
           <li class="lesson"><span class="n">02</span><div><h3>Инструменты</h3><p>Чем работать: раки, ножи, распылители, нагрев — минимальный набор и то, что можно добавить.</p></div><span class="tag">база</span></li>
           <li class="lesson"><span class="n">03</span><div><h3>Составы</h3><p>Монтажные и технические растворы: что, в какой пропорции и зачем.</p></div><span class="tag">база</span></li>
           <li class="lesson"><span class="n">04</span><div><h3>Как резать</h3><p>Раскрой по месту и безопасная работа ножом по лакокрасочному покрытию.</p></div><span class="tag">база</span></li>
-          <li class="lesson" data-zone="pillar"><span class="n">05</span><div><h3>Стойка</h3><p>Глянцевые стойки — то, что царапается первым и чего клиенту жалко больше всего.</p></div><span class="tag">стойки</span></li>
-          <li class="lesson" data-zone="lights"><span class="n">06</span><div><h3>Фары</h3><p>Оклейка оптики со сложной геометрией.</p></div><span class="tag">фары</span></li>
-          <li class="lesson" data-zone="lights"><span class="n">07</span><div><h3>Состав для фар</h3><p>Отдельный раствор под оптику и почему обычный не подходит.</p></div><span class="tag">фары</span></li>
-          <li class="lesson" data-zone="handles"><span class="n">08</span><div><h3>Подручки</h3><p>Зоны под дверными ручками — маленький элемент, который продаётся почти к каждому заказу.</p></div><span class="tag">ручки</span></li>
-          <li class="lesson" data-zone="sills"><span class="n">09</span><div><h3>Порожки</h3><p>Защита порогов от обуви и сколов, работа с изгибами.</p></div><span class="tag">порожки</span></li>
+          <li class="lesson" data-zone="roof"><span class="n">05</span><div><h3>Кромка крыши</h3><p>Не вся крыша, а полоса около 20 см над лобовым стеклом — туда прилетают камни.</p></div><span class="tag">крыша</span></li>
+          <li class="lesson" data-zone="pillar"><span class="n">06</span><div><h3>Стойка</h3><p>Глянцевые стойки — то, что царапается первым и чего клиенту жалко больше всего.</p></div><span class="tag">стойки</span></li>
+          <li class="lesson" data-zone="lights"><span class="n">07</span><div><h3>Фары</h3><p>Оклейка оптики со сложной геометрией.</p></div><span class="tag">фары</span></li>
+          <li class="lesson" data-zone="lights"><span class="n">08</span><div><h3>Состав для фар</h3><p>Отдельный раствор под оптику и почему обычный не подходит.</p></div><span class="tag">фары</span></li>
+          <li class="lesson" data-zone="handles"><span class="n">09</span><div><h3>Подручки</h3><p>Зоны под дверными ручками — маленький элемент, который продаётся почти к каждому заказу.</p></div><span class="tag">ручки</span></li>
+          <li class="lesson" data-zone="sills"><span class="n">10</span><div><h3>Порожки</h3><p>Пороги в дверных проёмах: клеим при открытой двери, там, куда наступают при посадке.</p></div><span class="tag">порожки</span></li>
         </ol>
       </div>
     </div>
@@ -493,7 +565,7 @@ footer a:hover{color:var(--led)}
           <p class="sub">смотришь и отрабатываешь сам</p>
           <div class="price">25 000<small>₽</small></div>
           <ul>
-            <li>Все 10 видеоуроков в закрытом Telegram-канале</li>
+            <li>Все 11 видеоуроков в закрытом Telegram-канале</li>
             <li>Доступ на 3 месяца</li>
             <li>Помощь с доступом и воспроизведением</li>
             <li class="no">Без ответов по технике и разбора работ</li>
@@ -506,7 +578,7 @@ footer a:hover{color:var(--led)}
           <p class="sub">Павел отвечает на твои вопросы</p>
           <div class="price">49 900<small>₽</small></div>
           <ul>
-            <li>Все 10 видеоуроков в закрытом Telegram-канале</li>
+            <li>Все 11 видеоуроков в закрытом Telegram-канале</li>
             <li>Доступ на 3 месяца</li>
             <li>Закрытая группа, где Павел лично отвечает на вопросы</li>
             <li>Сопровождение 1,5 месяца</li>
@@ -570,13 +642,16 @@ const bar = document.getElementById("top-bar"), hero = document.getElementById("
 new IntersectionObserver(([e]) => bar.classList.toggle("solid", !e.isIntersecting), {rootMargin: "-70px 0px 0px 0px"}).observe(hero);
 
 /* карта уроков */
-const names = {pillar:"стойки", lights:"фары", handles:"зоны под ручками", sills:"порожки"};
+const names = {roof:"кромка крыши · вид спереди", pillar:"стойки", lights:"фары · вид спереди", handles:"зоны под ручками", sills:"пороги · двери открыты"};
+const views = {roof:"front", lights:"front", sills:"open"};
 const zoneName = document.getElementById("zone-name");
 function light(z){
   document.querySelectorAll(".car .z").forEach(p => p.classList.toggle("on", p.dataset.zone === z));
   document.querySelectorAll(".zones button").forEach(b => b.classList.toggle("on", b.dataset.z === z));
   document.querySelectorAll(".lesson").forEach(l => l.classList.toggle("on", !!z && l.dataset.zone === z));
   zoneName.textContent = z ? names[z] : "наведи на урок";
+  const v = views[z] || "side";
+  document.querySelectorAll(".stage .view").forEach(s => s.classList.toggle("on", s.dataset.view === v));
 }
 document.querySelectorAll(".lesson").forEach(l => {
   l.addEventListener("mouseenter", () => light(l.dataset.zone || null));
