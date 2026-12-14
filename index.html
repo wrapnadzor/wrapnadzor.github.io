@@ -151,11 +151,18 @@ p{max-width:62ch}
 .car-box .eyebrow{display:flex;justify-content:space-between;gap:10px}
 .car-box .eyebrow b{color:var(--led);font-weight:600}
 .car{width:100%;height:auto;margin:22px 0 10px}
-.car .body{fill:#1d2228;stroke:#5d6772;stroke-width:1.5}
-.car .glass{fill:#0b0d10;stroke:#5d6772;stroke-width:1}
-.car .wheel{fill:#0b0d10;stroke:#5d6772;stroke-width:1.5}
-.car .rim{fill:none;stroke:#3b434c;stroke-width:6}
-.car .floor{stroke:rgba(244,248,252,.18);stroke-width:1}
+.car .body{fill:#1d2228;stroke:#6a7480;stroke-width:1.5}
+.car .trim{fill:#0d0f12}
+.car .glass{fill:#14202b;stroke:#3d4752;stroke-width:1}
+.car .crease{fill:none;stroke:rgba(244,248,252,.16);stroke-width:1.2}
+.car .seam{fill:none;stroke:rgba(0,0,0,.55);stroke-width:1.4}
+.car .mirror{fill:#1d2228;stroke:#6a7480;stroke-width:1.2}
+.car .tail{fill:#4a1c22;stroke:#6b2a31;stroke-width:1}
+.car .shadow{fill:rgba(0,0,0,.55)}
+.car .wheel{fill:#0b0d10;stroke:#3a424b;stroke-width:1.5}
+.car .rimc{fill:#151a20;stroke:#7d8792;stroke-width:2}
+.car .spoke{fill:none;stroke:#8a95a1;stroke-width:3;stroke-linecap:round}
+.car .hub{fill:#2a3038;stroke:#8a95a1;stroke-width:1.5}
 .car .z{fill:none;stroke:var(--steel);stroke-opacity:.35;stroke-width:9;stroke-linecap:round;transition:stroke .3s, stroke-opacity .3s, filter .3s}
 .car .z.fill{fill:var(--steel);fill-opacity:.25;stroke-width:2}
 .car .z.on{stroke:var(--led);stroke-opacity:1;filter:drop-shadow(0 0 6px rgba(244,248,252,.9)) drop-shadow(0 0 16px rgba(159,210,255,.8))}
@@ -384,21 +391,33 @@ footer a:hover{color:var(--led)}
       </div>
       <div class="prog-grid">
         <div class="car-box">
-          <p class="eyebrow"><span>карта уроков</span><b id="zone-name">наведи на урок</b></p>
-          <svg class="car" viewBox="0 0 800 270" role="img" aria-label="Схема автомобиля: элементы, которые разбираются в курсе">
-            <line class="floor" x1="20" y1="248" x2="780" y2="248"/>
-            <path class="body" d="M36 196 C34 172 46 158 84 152 L214 136 C254 106 318 78 402 74 C470 72 528 86 580 120 L690 136 C742 144 766 162 768 188 L768 204 C768 212 762 216 754 216 L682 216 A60 60 0 0 0 562 216 L248 216 A60 60 0 0 0 128 216 L50 216 C42 216 36 210 36 202 Z"/>
-            <path class="glass" d="M240 138 C276 112 328 92 392 88 L400 88 L404 138 Z"/>
-            <path class="glass" d="M418 88 C470 88 516 100 556 130 L560 138 L420 138 Z"/>
-            <circle class="wheel" cx="188" cy="216" r="46"/><circle class="rim" cx="188" cy="216" r="26"/>
-            <circle class="wheel" cx="622" cy="216" r="46"/><circle class="rim" cx="622" cy="216" r="26"/>
-            <path class="z" data-zone="pillar" d="M528 96 L572 128"/>
-            <path class="z" data-zone="pillar" d="M226 140 L262 112"/>
-            <path class="z fill" data-zone="lights" d="M712 150 C736 152 754 160 760 172 L728 172 C718 166 712 160 712 150 Z"/>
-            <path class="z fill" data-zone="lights" d="M44 168 C56 162 70 160 82 160 L80 174 L42 176 Z"/>
-            <path class="z" data-zone="handles" d="M352 160 L384 160"/>
-            <path class="z" data-zone="handles" d="M488 160 L520 160"/>
-            <path class="z" data-zone="sills" d="M262 222 L548 222"/>
+          <p class="eyebrow"><span>на примере Audi A4</span><b id="zone-name">наведи на урок</b></p>
+          <svg class="car" viewBox="0 0 900 276" role="img" aria-label="Audi A4 сбоку: элементы, которые разбираются в курсе">
+            <ellipse class="shadow" cx="452" cy="262" rx="420" ry="9"/>
+            <path class="body" d="M64 214 C50 212 42 204 40 190 L38 140 C38 116 44 100 60 92 L150 82 C190 56 240 34 290 26 C340 16 380 13 420 13 C460 13 486 18 506 28 L604 86 C690 96 770 106 828 118 C850 124 860 136 862 150 L864 196 C864 210 858 220 846 222 L776 222 C776 172 744 134 705 134 C666 134 634 172 634 222 L286 222 C286 172 255 134 216 134 C177 134 146 172 146 212 Z"/>
+            <path class="trim" d="M596 96 L504 36 C484 27 456 22 420 22 C378 22 338 27 298 36 C264 48 236 70 208 96 Z"/>
+            <path class="glass" d="M582 94 L500 40 C484 33 468 29 452 29 L452 95 Z"/>
+            <path class="glass" d="M440 29 C400 28 362 31 328 38 L310 95 L440 95 Z"/>
+            <path class="glass" d="M318 42 C290 51 262 68 236 92 L300 94 Z"/>
+            <path class="crease" d="M840 124 C640 114 300 106 58 102"/>
+            <path class="crease" d="M770 198 C600 194 420 194 300 198"/>
+            <path class="seam" d="M622 98 C618 140 618 186 626 222 M447 96 L447 222 M300 96 C296 140 292 180 290 216"/>
+            <path class="mirror" d="M600 98 L588 82 C580 76 564 78 562 86 L568 100 Z"/>
+            <path class="tail" d="M42 100 C64 96 96 94 124 92 L120 104 C92 106 66 108 44 112 Z"/>
+            <path class="z" data-zone="pillar" d="M598 90 L506 32"/>
+            <path class="z fill" data-zone="pillar" d="M442 28 L452 28 L452 96 L442 96 Z"/>
+            <path class="z fill" data-zone="lights" d="M790 112 C816 114 842 120 856 128 L858 140 C832 136 808 130 794 124 Z"/>
+            <path class="z" data-zone="handles" d="M540 116 L572 116"/>
+            <path class="z" data-zone="handles" d="M380 114 L412 114"/>
+            <path class="z" data-zone="sills" d="M304 228 L616 228"/>
+            <circle class="wheel" cx="216" cy="203" r="58"/>
+            <circle class="rimc" cx="216" cy="203" r="41"/>
+            <path class="spoke" d="M214.9 194.1L208.4 164.7 M217.1 194.1L223.6 164.7 M224.2 199.2L250.0 184.0 M224.8 201.3L254.7 198.4 M222.1 209.6L244.6 229.5 M220.4 210.9L232.4 238.4 M211.6 210.9L199.6 238.4 M209.9 209.6L187.4 229.5 M207.2 201.3L177.3 198.4 M207.8 199.2L182.0 184.0"/>
+            <circle class="hub" cx="216" cy="203" r="8"/>
+            <circle class="wheel" cx="705" cy="203" r="58"/>
+            <circle class="rimc" cx="705" cy="203" r="41"/>
+            <path class="spoke" d="M703.9 194.1L697.4 164.7 M706.1 194.1L712.6 164.7 M713.2 199.2L739.0 184.0 M713.8 201.3L743.7 198.4 M711.1 209.6L733.6 229.5 M709.4 210.9L721.4 238.4 M700.6 210.9L688.6 238.4 M698.9 209.6L676.4 229.5 M696.2 201.3L666.3 198.4 M696.8 199.2L671.0 184.0"/>
+            <circle class="hub" cx="705" cy="203" r="8"/>
           </svg>
           <div class="zones" role="group" aria-label="Элементы">
             <button type="button" data-z="pillar">Стойки</button>
